@@ -1,6 +1,6 @@
-# Weak-lensing radial acceleration relation of KiDS-1000 isolated galaxies: a test of Hyperconical Modified Gravity
+# Weak-lensing radial acceleration relation of KiDS-1000 isolated galaxies: A test of hyperconical modified gravity
 
-Code and data to reproduce every figure and table of the paper (R. Monjo and R. Ullah, A&A, in press, manuscript aa62683-26). The paper compares Hyperconical Modified Gravity (HMG), MOND and ΛCDM with the weak-lensing radial acceleration relation (RAR) of isolated KiDS-1000 galaxies (Brouwer et al. 2021).
+Code and data to reproduce every figure and table of the paper (R. Monjo and R. Ullah 2026, A&A, 716, A64, [doi:10.1051/0004-6361/202662683](https://doi.org/10.1051/0004-6361/202662683)). The paper compares hyperconical modified gravity (HMG), MOND and ΛCDM with the weak-lensing radial acceleration relation (RAR) of isolated KiDS-1000 galaxies (Brouwer et al. 2021).
 
 The repository is self-contained: the scripts read only `./data` and write only to `./outputs`.
 

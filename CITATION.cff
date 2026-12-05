@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite the associated paper and this repository."
 title: "Weak-lensing radial acceleration relation of KiDS-1000 isolated galaxies: HMG reproduction pipeline"
-abstract: "Self-contained pipeline reproducing the figures and tables of the paper testing Hyperconical Modified Gravity (HMG) against the KiDS-1000 weak-lensing radial acceleration relation of isolated galaxies, compared with MOND and Lambda-CDM."
+abstract: "Self-contained pipeline reproducing the figures and tables of the paper testing hyperconical modified gravity (HMG) against the KiDS-1000 weak-lensing radial acceleration relation of isolated galaxies, compared with MOND and Lambda-CDM."
 type: software
 authors:
   - family-names: Monjo
@@ -21,7 +21,7 @@ keywords:
   - dark matter
 preferred-citation:
   type: article
-  title: "Weak-lensing radial acceleration relation of KiDS-1000 isolated galaxies: a test of Hyperconical Modified Gravity"
+  title: "Weak-lensing radial acceleration relation of KiDS-1000 isolated galaxies: A test of hyperconical modified gravity"
   authors:
     - family-names: Monjo
       given-names: Robert
@@ -29,3 +29,6 @@ preferred-citation:
       given-names: R.
   journal: "Astronomy & Astrophysics"
   year: 2026
+  volume: 716
+  start: "A64"
+  doi: "10.1051/0004-6361/202662683"
